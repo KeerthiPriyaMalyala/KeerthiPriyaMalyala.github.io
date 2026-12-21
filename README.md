@@ -135,7 +135,7 @@ A civic technology platform designed to make public grievance management more in
 | Achievement            | Highlight                                          |
 | ---------------------- | -------------------------------------------------- |
 | Academics              | CGPA 9.49/10 · Department Rank 4                   |
-| Problem Solving        | 930+ LeetCode & GeeksforGeeks problems             |
+| Problem Solving        | 1000+ LeetCode & GeeksforGeeks problems             |
 | Hackathons             | National-level winner · 2 hackathon participations |
 | Scholarship            | Infosys STEM Stars Scholarship                     |
 | Technical Presentation | 2nd Prize — Inter-college competition              |
@@ -164,11 +164,9 @@ A civic technology platform designed to make public grievance management more in
 
 ## ✦ Contribution Snake
 
-\<div align="center">
-
-\<img src="[https://raw.githubusercontent.com/KeerthiPriyaMalyala/KeerthiPriyaMalyala/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/KeerthiPriyaMalyala/KeerthiPriyaMalyala/output/github-contribution-grid-snake-dark.svg)" width="100%" alt="GitHub contribution snake animation" />
-
-\</div>
+<div align="center">
+  <img src="https://raw.githubusercontent.com/KeerthiPriyaMalyala/KeerthiPriyaMalyala.github.io/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub Contribution Snake" />
+</div>
 
 ---
 
